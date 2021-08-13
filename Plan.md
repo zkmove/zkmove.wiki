@@ -12,7 +12,7 @@
 
 *  groth16 constraint system
 *  setup, prove and verify
-*  support all arithmetic bytecode
+*  support move script containing arithmetic bytecodes
 
 ### #3 Support most move bytecode [TBD]
 ### #4 Support Plonk [TBD]

@@ -1,20 +1,20 @@
 # Milestones
 
 ## Phase I: zkmove core
-### #1 Support the simplest addition operations [done]
+### #1 Support the simplest addition operations [8/30, done]
 
 *  a stack based interpreter 
 *  dummy constraint system
 *  move values adapt to finite fields
 *  support move bytecode: ldu8, pop, add
 
-### #2 Fully support arithmetic operations [done]
+### #2 Fully support arithmetic operations [9/30, done]
 
 *  groth16 constraint system
 *  setup, prove and verify
 *  support move script containing arithmetic bytecodes
 
-### #3 Support most move bytecode [TBD]
+### #3 Support most move bytecode [10/30]
 
 *  comparison, logical, function call, branch
 

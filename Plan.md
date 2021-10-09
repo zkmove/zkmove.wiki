@@ -19,8 +19,7 @@
 *  comparison, logical, function call, branch
 
 ### #4 Migrate to Plonk [TBD]
-*  dusk vs. halo2?
-*  investigate recursive circuit
+*  investigation (dusk vs. halo2, recursive)
 
 
 

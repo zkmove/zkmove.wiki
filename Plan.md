@@ -14,10 +14,13 @@
 *  setup, prove and verify
 *  support move script containing arithmetic bytecodes
 
-### #3 Support most move bytecode [10/30]
+### #3 Support most move bytecode [10/30, done]
 
 *  comparison, logical, function call, branch
 
-### #4 Support Plonk [TBD]
+### #4 migrate to Plonk [TBD]
+
+
+
 
 ## Phase II: zkmove net (TBD)

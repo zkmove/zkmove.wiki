@@ -17,6 +17,7 @@
 ### #3 Support most move bytecode [10/30, done]
 
 *  comparison, logical, function call, branch
+*  modules
 
 ### #4 Migrate to Plonk [TBD]
 *  investigation (dusk vs. halo2, recursive)

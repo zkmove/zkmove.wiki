@@ -1,6 +1,6 @@
 # Milestones
 
-## Phase I: zkmove core
+## Phase I: zkmove core POC
 ### #1 Support the simplest addition operations [8/30, done]
 
 *  a stack based interpreter 
@@ -24,4 +24,4 @@
 *  support halo2 plonk arithmetization
 
 
-## Phase II: zkmove net (TBD)
+## Phase II: zkmove net POC (TBD)

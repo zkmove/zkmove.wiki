@@ -19,9 +19,9 @@
 *  comparison, logical, function call, branch
 *  modules
 
-### #4 Migrate to Plonk [TBD]
+### #4 Migrate to Plonk [12/8, done]
 *  investigation (dusk vs. halo2, recursive)
-
+*  support halo2 plonk arithmetization
 
 
 ## Phase II: zkmove net (TBD)
